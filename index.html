@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Armando Kumani — Portfolio</title>
+  <meta name="description" content="Portfolio of Armando Kumani: a Jakarta EE hospital management system, a computational biology suite with Profile HMMs, and an applied cryptography lab.">
+  <meta name="theme-color" content="#0d1117">
+  <meta property="og:title" content="Armando Kumani — Portfolio">
+  <meta property="og:description" content="Java web apps, computational biology and applied cryptography projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://armandokumani.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">Armando Kumani</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="links/">Links</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle light/dark theme">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap">
+      <div class="hero">
+        <span class="eyebrow">Software developer</span>
+        <h1>I build web apps, algorithms and security tools.</h1>
+        <p>
+          My work spans an enterprise-style Java web application, a computational biology
+          pipeline built on dynamic programming and hidden Markov models, and hands-on
+          cryptanalysis of AES and RSA/Rabin.
+        </p>
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/armandokumani" rel="noopener">GitHub profile</a>
+        <a class="btn" href="links/">All links</a>
+      </div>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <p class="section-sub">Three repositories, each with a README covering setup and design.</p>
+
+        <div class="projects">
+          <article class="project">
+            <h3>Hospital Appointment &amp; Patient Management System</h3>
+            <p>
+              A role-based web application for appointment scheduling and patient records,
+              built with Java, Jakarta EE Servlets/JSP and MySQL using an MVC architecture.
+            </p>
+            <ul>
+              <li>Separate portals for administrators, doctors and patients</li>
+              <li>Conflict-free slot booking with status tracking</li>
+              <li>BCrypt-hashed credentials; database settings come from environment variables</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>Java</li><li>Jakarta EE</li><li>JSP / Servlets</li><li>MySQL</li><li>Maven</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/armandokumani/hospital-appointment-system" rel="noopener">View repository →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3>Bioinformatics Sequence Analysis &amp; Profile HMM</h3>
+            <p>
+              A Python pipeline that generates synthetic nucleotide sequences with embedded motifs,
+              aligns them, trains a Profile HMM and scores new sequences against a random background.
+            </p>
+            <ul>
+              <li>Needleman-Wunsch alignment and progressive multiple sequence alignment</li>
+              <li>Profile HMM with Viterbi training</li>
+              <li>Forward-algorithm scoring with numerically stable LogSumExp</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>Python</li><li>Dynamic programming</li><li>Hidden Markov Models</li><li>Computational biology</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/armandokumani/bioinformatics-sequence-analysis" rel="noopener">View repository →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3>Applied Cryptography Lab</h3>
+            <p>
+              Two cryptanalysis exercises implemented from scratch, each with a built-in self-test.
+            </p>
+            <ul>
+              <li>Chosen-plaintext oracle that tells AES-ECB from AES-CBC by spotting repeated blocks</li>
+              <li>Low-exponent Rabin/RSA decryption using modular square roots and the Chinese Remainder Theorem</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>Python</li><li>AES</li><li>RSA / Rabin</li><li>Number theory</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/armandokumani/applied-cryptography-lab" rel="noopener">View repository →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <p class="section-sub">Drawn from the projects above.</p>
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tags"><li>Java</li><li>Python</li><li>SQL</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web &amp; data</h3>
+            <ul class="tags"><li>Jakarta EE</li><li>JSP</li><li>JDBC</li><li>MySQL</li><li>Maven</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Algorithms &amp; security</h3>
+            <ul class="tags"><li>Sequence alignment</li><li>HMMs</li><li>Cryptanalysis</li><li>Number theory</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <ul class="tags"><li>Git</li><li>GitHub</li><li>UML</li></ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      © <span id="year">2026</span> Armando Kumani ·
+      <a href="https://github.com/armandokumani" rel="noopener">github.com/armandokumani</a> ·
+      <a href="links/">Links</a>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
