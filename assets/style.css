@@ -172,6 +172,13 @@ section h2 {
 }
 .project-links { display: flex; gap: 16px; font-weight: 600; font-size: 0.95rem; }
 
+.projects.mini { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.projects.mini .project { padding: 18px; }
+.projects.mini h3 { font-size: 1.02rem; }
+.projects.mini h3 a { color: var(--text); }
+.projects.mini p { font-size: 0.93rem; margin-bottom: 12px; }
+.projects.mini .tags { margin: 0; padding: 0; }
+
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
 .skill-group {
   background: var(--surface);

@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Armando Kumani | Portfolio</title>
-  <meta name="description" content="Portfolio of Armando Kumani: an open-world Unity game, a Jakarta EE hospital management system, a computational biology suite with Profile HMMs, and an applied cryptography lab.">
+  <meta name="description" content="Portfolio of Armando Kumani: a Spring Boot rental platform, an open-world Unity game, Java web apps, computational biology, cryptography, parallel computing and Android projects.">
   <meta name="theme-color" content="#0d1117">
   <meta property="og:title" content="Armando Kumani | Portfolio">
-  <meta property="og:description" content="Unity game development, Java web apps, computational biology and applied cryptography projects.">
+  <meta property="og:description" content="Spring Boot and Java web apps, Unity game development, computational biology, cryptography and more.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://armandokumani.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -20,6 +20,7 @@
       <a class="brand" href="#top">Armando Kumani</a>
       <nav class="nav" aria-label="Primary">
         <a href="#projects">Projects</a>
+        <a href="#more">More</a>
         <a href="#skills">Skills</a>
         <a href="links/">Links</a>
         <button class="theme-toggle" type="button" aria-label="Toggle light/dark theme">◐</button>
@@ -33,9 +34,9 @@
         <span class="eyebrow">Software developer</span>
         <h1>I build games, web apps, algorithms and security tools.</h1>
         <p>
-          My work spans an open-world 3D game in Unity, an enterprise-style Java web application,
+          My work spans a security-tested Spring Boot rental platform, an open-world 3D game in Unity,
           a computational biology pipeline built on dynamic programming and hidden Markov models,
-          and hands-on cryptanalysis of AES and RSA/Rabin.
+          hands-on cryptanalysis of AES and RSA/Rabin, parallel computing in C and Android apps.
         </p>
         <a class="btn primary" href="#projects">See my projects</a>
         <a class="btn" href="https://github.com/armandokumani" rel="noopener">GitHub profile</a>
@@ -44,9 +45,31 @@
 
       <section id="projects">
         <h2>Projects</h2>
-        <p class="section-sub">Four repositories, each with a README covering setup and design.</p>
+        <p class="section-sub">Featured repositories, each with a README covering setup and design.</p>
 
         <div class="projects">
+          <article class="project">
+            <a href="https://github.com/armandokumani/stegi-rentals" rel="noopener">
+              <img class="project-shot" src="assets/stegi.jpg" alt="Stegi search page with rental listings shown on a map of Greece" width="1280" height="720" loading="lazy">
+            </a>
+            <h3>Stegi: Rental Listings Platform</h3>
+            <p>
+              A full-stack rental platform for Greek cities, built as an individual project. Landlords publish homes
+              with photos and a map location; tenants search, browse on a map, keep favourites and save searches.
+            </p>
+            <ul>
+              <li>REST API with Spring Boot 4, Spring Security (JWT, tenant and landlord roles), JPA and Flyway on PostgreSQL</li>
+              <li>Search with filters, sorting and paging, plus rent-per-m² analytics per neighbourhood computed in SQL</li>
+              <li>38 JUnit tests in GitHub Actions CI and 95 scripted attack, XSS and data-exposure checks</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>PostgreSQL</li><li>JavaScript</li><li>Leaflet</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/armandokumani/stegi-rentals" rel="noopener">View repository →</a>
+            </div>
+          </article>
+
           <article class="project">
             <a href="https://github.com/armandokumani/glorbville" rel="noopener">
               <img class="project-shot" src="assets/glorbville.jpg" alt="Aerial view of the Glorbville alien village" width="1280" height="720" loading="lazy">
@@ -126,13 +149,85 @@
         </div>
       </section>
 
+      <section id="more">
+        <h2>More projects</h2>
+        <p class="section-sub">Coursework and side projects, all on GitHub.</p>
+        <div class="projects mini">
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/parallel-matrix-multiplication" rel="noopener">Parallel Matrix Multiplication</a></h3>
+            <p>Sequential, POSIX Threads and OpenMP versions in C, with benchmarks and speedup plots.</p>
+            <ul class="tags"><li>C</li><li>Pthreads</li><li>OpenMP</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/smart-room-nlp" rel="noopener">Smart Room NLP Assistant</a></h3>
+            <p>Three stages: a rule-based parser, TF-IDF with logistic regression (96.4% accuracy) and sentence embeddings.</p>
+            <ul class="tags"><li>Python</li><li>scikit-learn</li><li>NLP</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/speed-tracker-android" rel="noopener">Speed Tracker</a></h3>
+            <p>Android app that records trip speed with GPS and shows statistics stored in SQLite.</p>
+            <ul class="tags"><li>Java</li><li>Android</li><li>SQLite</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/theme-explorer-android" rel="noopener">Theme Explorer</a></h3>
+            <p>Android app presenting ancient Greek monuments with Material components.</p>
+            <ul class="tags"><li>Java</li><li>Android</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/uk-road-accidents-sql" rel="noopener">UK Road Accidents SQL</a></h3>
+            <p>PostgreSQL schema, queries and index tuning on 1.9 million accident records (group project).</p>
+            <ul class="tags"><li>PostgreSQL</li><li>SQL</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/solid-principles" rel="noopener">SOLID Principles</a></h3>
+            <p>Interface Segregation and Single Responsibility refactorings in Java and C++.</p>
+            <ul class="tags"><li>Java</li><li>C++</li><li>Design</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/esports-participants-analysis" rel="noopener">E-sports Participants Analysis</a></h3>
+            <p>Merge-sort analysis of a tournament sign-up list in C++, with a Python data generator.</p>
+            <ul class="tags"><li>C++</li><li>Algorithms</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/pacman-winforms" rel="noopener">Pac-Man Style Game</a></h3>
+            <p>A cherry chase game in C# Windows Forms.</p>
+            <ul class="tags"><li>C#</li><li>WinForms</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/story-reader-winforms" rel="noopener">Story Reader</a></h3>
+            <p>C# Windows Forms app that reads stories aloud from an Access database.</p>
+            <ul class="tags"><li>C#</li><li>Text-to-speech</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/matlab-signals-systems" rel="noopener">Signals and Systems</a></h3>
+            <p>MATLAB exercises: sampling, DFT, note synthesis and DCT image compression.</p>
+            <ul class="tags"><li>MATLAB</li><li>DSP</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/grammar-quest" rel="noopener">Grammar Quest</a></h3>
+            <p>Browser grammar quiz game for primary school pupils.</p>
+            <ul class="tags"><li>JavaScript</li><li>HTML/CSS</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/tictactoe-app-inventor" rel="noopener">Tic-Tac-Toe</a></h3>
+            <p>Two-player Android game made with MIT App Inventor.</p>
+            <ul class="tags"><li>App Inventor</li><li>Android</li></ul>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/armandokumani/web-basics" rel="noopener">Web Basics</a></h3>
+            <p>HTML, JavaScript and PHP exercises: registration form, call charges calculator, vowel counter.</p>
+            <ul class="tags"><li>HTML</li><li>JavaScript</li><li>PHP</li></ul>
+          </article>
+        </div>
+      </section>
+
       <section id="skills">
         <h2>Skills</h2>
         <p class="section-sub">Drawn from the projects above.</p>
         <div class="skills">
           <div class="skill-group">
             <h3>Languages</h3>
-            <ul class="tags"><li>Java</li><li>Python</li><li>C#</li><li>SQL</li></ul>
+            <ul class="tags"><li>Java</li><li>Python</li><li>C#</li><li>C/C++</li><li>SQL</li><li>JavaScript</li><li>MATLAB</li></ul>
           </div>
           <div class="skill-group">
             <h3>Games &amp; 3D</h3>
@@ -140,15 +235,15 @@
           </div>
           <div class="skill-group">
             <h3>Web &amp; data</h3>
-            <ul class="tags"><li>Jakarta EE</li><li>JSP</li><li>JDBC</li><li>MySQL</li><li>Maven</li></ul>
+            <ul class="tags"><li>Spring Boot</li><li>Spring Security</li><li>JPA / Flyway</li><li>PostgreSQL</li><li>Jakarta EE</li><li>MySQL</li><li>Android</li></ul>
           </div>
           <div class="skill-group">
             <h3>Algorithms &amp; security</h3>
-            <ul class="tags"><li>Sequence alignment</li><li>HMMs</li><li>Cryptanalysis</li><li>Number theory</li></ul>
+            <ul class="tags"><li>Sequence alignment</li><li>HMMs</li><li>Cryptanalysis</li><li>Web security testing</li><li>OpenMP</li><li>NLP</li></ul>
           </div>
           <div class="skill-group">
             <h3>Tools</h3>
-            <ul class="tags"><li>Git</li><li>Git LFS</li><li>GitHub</li><li>UML</li></ul>
+            <ul class="tags"><li>Git</li><li>GitHub Actions</li><li>JUnit</li><li>Docker</li><li>Maven</li><li>UML</li></ul>
           </div>
         </div>
       </section>
