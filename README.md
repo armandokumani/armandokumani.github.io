@@ -10,7 +10,7 @@ Source for my GitHub Pages site. It is plain HTML, CSS and a little JavaScript, 
 ```
 index.html        # portfolio
 links/index.html  # link-in-bio page
-assets/           # shared stylesheet, theme toggle script, favicon
+assets/           # stylesheet, theme toggle and page scripts, favicon, font, screenshots, CV (PDF, without phone number)
 ```
 
 ## Run locally
