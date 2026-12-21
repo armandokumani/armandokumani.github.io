@@ -50,17 +50,19 @@
         <div class="projects">
           <article class="project">
             <a href="https://github.com/armandokumani/stegi-rentals" rel="noopener">
-              <img class="project-shot" src="assets/stegi.jpg" alt="Stegi search page with rental listings shown on a map of Greece" width="1280" height="720" loading="lazy">
+              <img class="project-shot" src="assets/stegi.jpg" alt="Stegi home page: a drone video of the Acropolis behind the headline and the search bar" width="1280" height="720" loading="lazy">
             </a>
             <h3>Stegi: Rental Listings Platform</h3>
             <p>
               A full-stack rental platform for Greek cities, built as an individual project. Landlords publish homes
               with photos and a map location; tenants search, browse on a map, keep favourites and save searches.
+              The home page plays a drone video of Athens behind the search bar.
             </p>
             <ul>
               <li>REST API with Spring Boot 4, Spring Security (JWT, tenant and landlord roles), JPA and Flyway on PostgreSQL</li>
               <li>Search with filters, sorting and paging, plus rent-per-m² analytics per neighbourhood computed in SQL</li>
-              <li>38 JUnit tests in GitHub Actions CI and 95 scripted attack, XSS and data-exposure checks</li>
+              <li>Hand-written responsive frontend (no framework): video hero, photo galleries, warm Mediterranean design</li>
+              <li>38 JUnit tests in CI, 98 scripted attack, XSS and data-exposure checks, and an OWASP ZAP scan with every finding fixed</li>
             </ul>
             <ul class="tags" aria-label="Technologies">
               <li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>PostgreSQL</li><li>JavaScript</li><li>Leaflet</li>
