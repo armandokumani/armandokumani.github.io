@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Armando Kumani | Software Developer</title>
-  <meta name="description" content="Armando Kumani, fourth-year Informatics student at the University of Piraeus. Spring Boot web apps, a Unity open-world game, security testing, algorithms and applied AI.">
+  <meta name="description" content="Armando Kumani, fourth-year Informatics student at the University of Piraeus. A local AI voice assistant, Spring Boot web apps, a Unity open-world game, security testing and algorithms.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Armando Kumani | Software Developer">
-  <meta property="og:description" content="Spring Boot web apps, Unity games, security testing and applied AI. Projects, CV and contact.">
+  <meta property="og:description" content="A local AI voice assistant, Spring Boot web apps, Unity games and security testing. Projects, CV and contact.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://armandokumani.github.io/">
   <meta property="og:image" content="https://armandokumani.github.io/assets/stegi.jpg">
   <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=3">
+  <link rel="stylesheet" href="assets/style.css?v=4">
   <script src="assets/theme.js?v=3"></script>
 </head>
 <body>
@@ -50,11 +50,33 @@
     <section id="work" class="with-label">
       <h2 class="vlabel">selected work</h2>
       <div class="cases">
+        <article class="case wide reveal">
+          <a class="case-shot" href="https://github.com/armandokumani/jarvis-voice-assistant" rel="noopener">
+            <img src="assets/jarvis.jpg" alt="Jarvis dashboard with system gauges, the voice core, today's agenda and recent actions" width="1280" height="800" loading="lazy">
+          </a>
+          <div class="case-text">
+            <p class="case-kind">01 / ai voice assistant <span class="wip">work in progress</span></p>
+            <h3>Jarvis: Local Voice Assistant</h3>
+            <p>
+              A voice assistant for Windows that runs entirely on my laptop. Say "hey jarvis" (or clap twice) and it
+              opens apps, controls media, manages tasks, notes and reminders, checks the weather and searches the web.
+            </p>
+            <ul class="points">
+              <li>openWakeWord, faster-whisper and Kokoro voice around a 4B Ollama model with tool calling</li>
+              <li>Exact router for common commands plus per-request tool selection: 70/70 on a spoken-command eval, 117 tests</li>
+              <li>Safety tiers (risky actions wait for "confirm"), interrupting by talking over it, a live HUD dashboard</li>
+            </ul>
+            <p class="wip-note">Not finished: I use it every day and keep adding to it. Next up are search over my notes, a study mode, screen awareness and Greek.</p>
+            <p class="stack">Python · Ollama · faster-whisper · Kokoro TTS · pywebview</p>
+            <a class="more" href="https://github.com/armandokumani/jarvis-voice-assistant" rel="noopener">view repository</a>
+          </div>
+        </article>
+
         <article class="case reveal">
           <a class="case-shot" href="https://github.com/armandokumani/stegi-rentals" rel="noopener">
             <img src="assets/stegi.jpg" alt="Stegi home page: a drone video of the Acropolis behind the headline and the search bar" width="1280" height="720" loading="lazy">
           </a>
-          <p class="case-kind">01 / full-stack web app</p>
+          <p class="case-kind">02 / full-stack web app</p>
           <h3>Stegi: Rental Listings Platform</h3>
           <p>
             Homes to rent in Athens, Piraeus and Thessaloniki. Landlords publish homes with photos and a map location;
@@ -73,7 +95,7 @@
           <a class="case-shot" href="https://github.com/armandokumani/glorbville" rel="noopener">
             <img src="assets/glorbville.jpg" alt="Aerial view of the Glorbville alien village" width="1280" height="720" loading="lazy">
           </a>
-          <p class="case-kind">02 / 3D game, solo</p>
+          <p class="case-kind">03 / 3D game, solo</p>
           <h3>Glorbville: Open-World 3D RPG</h3>
           <p>An alien village on the planet Zyx-9, built solo in Unity 6 with about 14,000 lines of C# across 77 scripts.</p>
           <ul class="points">
@@ -91,28 +113,28 @@
       <h2 class="title right">personal projects</h2>
       <div class="cards">
         <article class="card reveal">
-          <p class="case-kind">03 / web app, java</p>
+          <p class="case-kind">04 / web app, java</p>
           <h3>Hospital Appointment &amp; Patient Management</h3>
           <p>Role-based portals for administrators, doctors and patients with conflict-free slot booking, built with Jakarta EE Servlets/JSP and MySQL on MVC.</p>
           <p class="stack">Java · Jakarta EE · MySQL</p>
           <a class="more" href="https://github.com/armandokumani/hospital-appointment-system" rel="noopener">repository</a>
         </article>
         <article class="card reveal">
-          <p class="case-kind">04 / algorithms, python</p>
+          <p class="case-kind">05 / algorithms, python</p>
           <h3>Bioinformatics &amp; Profile HMM</h3>
           <p>Needleman-Wunsch and progressive alignment, a profile HMM with Viterbi training and stable Forward scoring; 100% test accuracy.</p>
           <p class="stack">Python · Dynamic programming · HMMs</p>
           <a class="more" href="https://github.com/armandokumani/bioinformatics-sequence-analysis" rel="noopener">repository</a>
         </article>
         <article class="card reveal">
-          <p class="case-kind">05 / security, python</p>
+          <p class="case-kind">06 / security, python</p>
           <h3>Applied Cryptography Lab</h3>
           <p>A chosen-plaintext oracle that tells AES-ECB from AES-CBC, and low-exponent Rabin/RSA decryption with modular square roots and the CRT.</p>
           <p class="stack">Python · AES · RSA / Rabin</p>
           <a class="more" href="https://github.com/armandokumani/applied-cryptography-lab" rel="noopener">repository</a>
         </article>
         <article class="card reveal">
-          <p class="case-kind">06 / parallel computing, c</p>
+          <p class="case-kind">07 / parallel computing, c</p>
           <h3>Parallel Matrix Multiplication</h3>
           <p>Matrix multiplication with Pthreads and OpenMP, with speedup benchmarks across thread counts and matrix sizes.</p>
           <p class="stack">C · Pthreads · OpenMP</p>
@@ -168,7 +190,7 @@
         </div>
         <div>
           <h3>ai &amp; algorithms</h3>
-          <ul><li>Small language models</li><li>RAG</li><li>NLP</li><li>HMMs</li><li>OpenMP</li></ul>
+          <ul><li>Small language models</li><li>RAG</li><li>LLM tool calling (Ollama)</li><li>Speech (Whisper, TTS)</li><li>NLP</li><li>HMMs</li><li>OpenMP</li></ul>
           <h3>games &amp; mobile</h3>
           <ul><li>Unity 6</li><li>URP</li><li>Shaders</li><li>NavMesh AI</li><li>Android</li></ul>
         </div>
