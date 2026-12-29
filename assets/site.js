@@ -2,10 +2,24 @@
   var root = document.documentElement;
   root.classList.add("js");
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  var year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 
-  // Fade sections in as they scroll into view (skipped for reduced motion)
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Type the hero line once, like a terminal prompt
+  var typed = document.querySelector(".typed");
+  if (typed && !reduce) {
+    var full = typed.textContent, n = 0;
+    typed.textContent = "";
+    var tick = function () {
+      typed.textContent = full.slice(0, ++n);
+      if (n < full.length) setTimeout(tick, 55);
+    };
+    setTimeout(tick, 350);
+  }
+
+  // Fade sections in as they scroll into view
   var items = document.querySelectorAll(".reveal");
   if (reduce || !("IntersectionObserver" in window)) {
     items.forEach(function (el) { el.classList.add("in"); });
@@ -21,32 +35,17 @@
     items.forEach(function (el) { observer.observe(el); });
   }
 
-  // Faint star field behind the hero, redrawn on resize and theme change
-  var canvas = document.querySelector(".stars");
-  if (canvas) {
-    var stars = [];
-    for (var i = 0; i < 140; i++) {
-      stars.push({ x: Math.random(), y: Math.random(), r: Math.random() * 1.1 + 0.3, a: Math.random() * 0.5 + 0.15 });
-    }
-    var draw = function () {
-      var dpr = window.devicePixelRatio || 1;
-      var w = canvas.clientWidth, h = canvas.clientHeight;
-      canvas.width = w * dpr;
-      canvas.height = h * dpr;
-      var ctx = canvas.getContext("2d");
-      ctx.scale(dpr, dpr);
-      var rgb = getComputedStyle(root).getPropertyValue("--star").trim();
-      stars.forEach(function (s) {
-        ctx.fillStyle = "rgba(" + rgb + "," + s.a + ")";
-        ctx.beginPath();
-        ctx.arc(s.x * w, s.y * h, s.r, 0, Math.PI * 2);
-        ctx.fill();
+  // Underline the side-nav entry of the section in view
+  var links = document.querySelectorAll(".side-nav a");
+  if (links.length && "IntersectionObserver" in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var id = entry.target.id || "top";
+        links.forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + id); });
       });
-    };
-    draw();
-    window.addEventListener("resize", draw);
-    new MutationObserver(draw).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
-    window.matchMedia("(prefers-color-scheme: light)").addEventListener("change", draw);
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    document.querySelectorAll(".hero, main section[id]").forEach(function (s) { spy.observe(s); });
   }
 
   // Copy the email address
@@ -54,8 +53,8 @@
     button.addEventListener("click", function () {
       var text = button.getAttribute("data-copy");
       var done = function () {
-        button.textContent = "Copied";
-        setTimeout(function () { button.textContent = "Copy"; }, 1800);
+        button.textContent = "copied";
+        setTimeout(function () { button.textContent = "copy"; }, 1800);
       };
       if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
     });
